@@ -1,0 +1,5 @@
+# Registers the Host half of @local/dsh-agency-skills. The Client half is
+# discovered from package.json `dsh.client` and loaded as a Web module.
+- insert:
+    - id: '@local/dsh-agency-skills'
+      name: '@local/dsh-agency-skills'

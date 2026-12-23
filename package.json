@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-agency-skills",
+  "version": "0.2.0",
+  "description": "技能库：浏览 Agency Agents 的 283 个角色与 GameDev Agent Skills 的 83 个游戏开发技能，按项目自动推荐并安装到 .dsh/skills。",
+  "private": true,
+  "type": "commonjs",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "meta": {
+    "title": "技能库 · Agency + GameDev",
+    "description": "浏览 283 个 Agency 专家角色与 83 个 GameDev 游戏开发技能（含 Godot、Unity、Unreal、Roblox 等）；根据项目文件与依赖给出本地推荐，一键安装到项目的 .dsh/skills；新项目首次打开时自动挑选最匹配的技能。"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./icon.svg": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "data",
+    "locale",
+    "scripts",
+    "tests",
+    "licenses",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "icon.svg",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "test": "node --test tests/core.test.js tests/host.test.js tests/client.test.js",
+    "build:library": "node scripts/build-library.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ],
+      "platform": "web"
+    }
+  }
+}

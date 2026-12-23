@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Agency 技能库">
+  <defs>
+    <linearGradient id="agency-skills-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5667ff"/>
+      <stop offset="1" stop-color="#19b8a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#agency-skills-g)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 6.6 26.2 12 16 17.4 5.8 12Z" fill="#ffffff" fill-opacity="0.96"/>
+    <path d="m6.6 16.8 9.4 4.9 9.4-4.9"/>
+    <path d="m6.6 21.4 9.4 4.9 9.4-4.9"/>
+  </g>
+</svg>

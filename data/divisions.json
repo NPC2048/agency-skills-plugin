@@ -1,0 +1,184 @@
+[
+  {
+    "id": "academic",
+    "label": "Academic",
+    "labelZh": "学术研究",
+    "count": 6,
+    "source": "agency"
+  },
+  {
+    "id": "design",
+    "label": "Design",
+    "labelZh": "设计",
+    "count": 10,
+    "source": "agency"
+  },
+  {
+    "id": "engineering",
+    "label": "Engineering",
+    "labelZh": "工程开发",
+    "count": 66,
+    "source": "agency"
+  },
+  {
+    "id": "finance",
+    "label": "Finance",
+    "labelZh": "财务",
+    "count": 5,
+    "source": "agency"
+  },
+  {
+    "id": "game-development",
+    "label": "Game Development",
+    "labelZh": "游戏开发",
+    "count": 21,
+    "source": "agency"
+  },
+  {
+    "id": "gis",
+    "label": "GIS",
+    "labelZh": "地理信息",
+    "count": 13,
+    "source": "agency"
+  },
+  {
+    "id": "healthcare",
+    "label": "Healthcare",
+    "labelZh": "医疗健康",
+    "count": 3,
+    "source": "agency"
+  },
+  {
+    "id": "marketing",
+    "label": "Marketing",
+    "labelZh": "市场营销",
+    "count": 37,
+    "source": "agency"
+  },
+  {
+    "id": "paid-media",
+    "label": "Paid Media",
+    "labelZh": "付费媒体",
+    "count": 7,
+    "source": "agency"
+  },
+  {
+    "id": "product",
+    "label": "Product",
+    "labelZh": "产品",
+    "count": 6,
+    "source": "agency"
+  },
+  {
+    "id": "project-management",
+    "label": "Project Management",
+    "labelZh": "项目管理",
+    "count": 7,
+    "source": "agency"
+  },
+  {
+    "id": "research",
+    "label": "Research",
+    "labelZh": "研究",
+    "count": 1,
+    "source": "agency"
+  },
+  {
+    "id": "sales",
+    "label": "Sales",
+    "labelZh": "销售",
+    "count": 9,
+    "source": "agency"
+  },
+  {
+    "id": "security",
+    "label": "Security",
+    "labelZh": "安全",
+    "count": 12,
+    "source": "agency"
+  },
+  {
+    "id": "spatial-computing",
+    "label": "Spatial Computing",
+    "labelZh": "空间计算",
+    "count": 6,
+    "source": "agency"
+  },
+  {
+    "id": "specialized",
+    "label": "Specialized",
+    "labelZh": "专业专项",
+    "count": 59,
+    "source": "agency"
+  },
+  {
+    "id": "support",
+    "label": "Support",
+    "labelZh": "客户支持",
+    "count": 6,
+    "source": "agency"
+  },
+  {
+    "id": "testing",
+    "label": "Testing",
+    "labelZh": "测试",
+    "count": 9,
+    "source": "agency"
+  },
+  {
+    "id": "gamedev-godot",
+    "label": "Godot",
+    "labelZh": "Godot 引擎",
+    "count": 16,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-unity",
+    "label": "Unity",
+    "labelZh": "Unity 引擎",
+    "count": 9,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-unreal",
+    "label": "Unreal Engine",
+    "labelZh": "Unreal 引擎",
+    "count": 6,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-web",
+    "label": "Web game engines",
+    "labelZh": "Web 游戏引擎",
+    "count": 7,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-other",
+    "label": "Other game engines",
+    "labelZh": "其他游戏引擎",
+    "count": 13,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-techniques",
+    "label": "Game dev techniques",
+    "labelZh": "游戏通用技法",
+    "count": 16,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-genres",
+    "label": "Game genres",
+    "labelZh": "游戏类型",
+    "count": 9,
+    "source": "gamedev"
+  },
+  {
+    "id": "gamedev-workflows",
+    "label": "Game workflows",
+    "labelZh": "游戏工作流",
+    "count": 7,
+    "source": "gamedev"
+  }
+]
